@@ -3,130 +3,632 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>TrialGuard Support | Eluma Technologies</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Official TrialSentra customer support by Eluma Technologies.">
+  <title>TrialSentra Support | Eluma Technologies</title>
+
   <style>
-    * { box-sizing: border-box; }
+    * {
+      box-sizing: border-box;
+    }
 
     body {
       margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, Arial, sans-serif;
       background: #101827;
-      color: #f4f7fb;
-      line-height: 1.7;
+      color: #e8eef5;
+      font-family: -apple-system, BlinkMacSystemFont,
+        "Segoe UI", sans-serif;
+      line-height: 1.75;
     }
 
     header {
+      background: linear-gradient(
+        145deg, #101827, #172e50, #14233b
+      );
+      padding: 64px 24px;
       text-align: center;
-      padding: 75px 20px;
-      background: #172438;
-      border-bottom: 1px solid #29394c;
+      border-bottom: 1px solid #294a78;
     }
 
-    .logo {
-      color: #54D6A0;
-      font-weight: bold;
+    .brand {
+      color: #69a7ff;
+      font-size: 17px;
+      font-weight: 800;
       letter-spacing: 4px;
-      font-size: 18px;
     }
 
-    h1 { font-size: 38px; margin: 12px 0; }
+    .company {
+      color: #a3b7d6;
+      font-size: 13px;
+      letter-spacing: 1px;
+      margin-top: 8px;
+    }
 
-    header p { color: #bdc8d6; }
+    h1 {
+      font-size: 38px;
+      margin: 18px 0 10px;
+      color: #ffffff;
+    }
+
+    h2 {
+      color: #82b5ff;
+      font-size: 23px;
+      margin-top: 36px;
+    }
+
+    h3 {
+      color: #e8eef5;
+      font-size: 17px;
+      margin-top: 24px;
+    }
 
     main {
-      max-width: 760px;
-      margin: 45px auto;
-      padding: 0 22px;
+      max-width: 850px;
+      margin: auto;
+      padding: 36px 24px 72px;
     }
 
-    h2 { color: #54D6A0; margin-top: 35px; }
+    p, li {
+      color: #c4cfdb;
+    }
 
-    .support-card {
-      background: #19283b;
-      border: 1px solid #304157;
-      border-radius: 14px;
-      padding: 28px;
-      margin-top: 25px;
+    li {
+      margin-bottom: 8px;
     }
 
     a {
-      color: #54D6A0;
+      color: #82b5ff;
+      overflow-wrap: anywhere;
+    }
+
+    .support-card {
+      background: #172338;
+      border: 1px solid #294a78;
+      border-radius: 16px;
+      padding: 24px;
+      margin: 24px 0;
+    }
+
+    .support-card h2 {
+      margin-top: 0;
+    }
+
+    .button {
+      display: inline-block;
+      background: #185abd;
+      color: #ffffff;
+      padding: 12px 24px;
+      border-radius: 10px;
       text-decoration: none;
-      font-weight: 600;
+      font-weight: 700;
+      margin: 10px 0;
+    }
+
+    .plan-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      margin: 24px 0;
+    }
+
+    .plan {
+      background: #172338;
+      border: 1px solid #294a78;
+      border-radius: 14px;
+      padding: 20px;
+    }
+
+    .plan h3 {
+      margin-top: 0;
+    }
+
+    .price {
+      color: #82b5ff;
+      font-size: 30px;
+      font-weight: 800;
+    }
+
+    .price span {
+      font-size: 14px;
+      color: #a3b7d6;
+      font-weight: 400;
+    }
+
+    .notice {
+      background: #172338;
+      border-left: 3px solid #69a7ff;
+      padding: 16px 20px;
+      border-radius: 6px;
+      margin: 20px 0;
+    }
+
+    details {
+      background: #172338;
+      border: 1px solid #294a78;
+      border-radius: 10px;
+      padding: 16px 20px;
+      margin: 12px 0;
+    }
+
+    summary {
+      cursor: pointer;
+      font-weight: 700;
+      color: #e8eef5;
     }
 
     footer {
       text-align: center;
-      padding: 35px 15px;
-      color: #8291a3;
-      border-top: 1px solid #29394c;
+      padding: 32px 24px;
+      border-top: 1px solid #294a78;
+      color: #a5b1c0;
+      font-size: 13px;
+    }
+
+    footer a {
+      display: inline-block;
+      margin: 6px 10px;
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 30px;
+      }
+
+      header {
+        padding: 44px 20px;
+      }
+
+      main {
+        padding: 24px 20px 48px;
+      }
+
+      .plan-grid {
+        grid-template-columns: 1fr;
+      }
     }
   </style>
 </head>
 
 <body>
+
   <header>
-    <div class="logo">TRIALGUARD</div>
+    <div class="brand">TRIALSENTRA</div>
+    <div class="company">BY ELUMA TECHNOLOGIES</div>
     <h1>We're Here to Help</h1>
-    <p>Welcome to TrialGuard Support.</p>
+    <p>Your subscriptions. Your control.</p>
+    <p>Welcome to the official TrialSentra Support Center.</p>
   </header>
 
   <main>
-    <h2>How Can We Help?</h2>
-    <p>
-      Thank you for using TrialGuard. Our goal is to help
-      you manage subscriptions, monitor renewal dates,
-      and stay ahead of recurring payments.
-    </p>
 
     <div class="support-card">
-      <h2>Contact Support</h2>
+      <h2>Contact Customer Support</h2>
+
       <p>
-        Have a question, need assistance, or experiencing
-        a problem with TrialGuard?
+        Have a question, experiencing a problem, or need
+        assistance with your TrialSentra account?
+        Contact our support team.
       </p>
+
       <p>
-        Email us at:
+        <strong>Email:</strong>
         <a href="mailto:Elumatechnologies@gmail.com">
           Elumatechnologies@gmail.com
         </a>
       </p>
+
+      <a class="button"
+         href="mailto:Elumatechnologies@gmail.com?subject=TrialSentra%20Support">
+        Contact Support
+      </a>
+
+      <p>
+        To help us investigate your issue, please include
+        a description of the problem, your device model,
+        operating system version, and app version,
+        if available.
+      </p>
+
+      <p>
+        Never send your password, verification codes,
+        or full payment card information.
+      </p>
     </div>
 
-    <h2>Common Questions</h2>
+    <h2>Getting Started</h2>
 
-    <h3>How do I add a subscription?</h3>
+    <details>
+      <summary>What is TrialSentra?</summary>
+      <p>
+        TrialSentra helps you track subscriptions,
+        monitor free trials, organize recurring
+        expenses, and receive reminders before
+        upcoming renewal dates.
+      </p>
+      <p>
+        TrialSentra is a subscription tracking tool.
+        It does not automatically cancel subscriptions
+        or guarantee that third-party charges will
+        be prevented.
+      </p>
+    </details>
+
+    <details>
+      <summary>How do I add a subscription?</summary>
+      <p>
+        Open TrialSentra and select the option to
+        add a subscription. Enter the service name,
+        price, billing frequency, renewal date,
+        and other relevant information.
+      </p>
+      <p>
+        Save the subscription to begin tracking it.
+      </p>
+    </details>
+
+    <details>
+      <summary>How does screenshot scanning work?</summary>
+      <p>
+        When adding a subscription, you can select
+        a subscription screenshot for text recognition.
+        TrialSentra attempts to identify relevant
+        subscription details automatically.
+      </p>
+      <p>
+        Always review the extracted information
+        before saving. Screenshot recognition may
+        not identify every detail correctly.
+      </p>
+    </details>
+
+    <details>
+      <summary>How do I edit or remove a subscription?</summary>
+      <p>
+        Open the subscription you want to manage
+        and select the edit or remove option.
+      </p>
+      <p>
+        Removing a subscription from TrialSentra
+        does not cancel it with the original
+        subscription provider.
+      </p>
+    </details>
+
+    <h2>Membership Plans</h2>
+
     <p>
-      Open TrialGuard and use the Add Trial option to
-      enter your subscription details.
+      TrialSentra offers a Free plan and two
+      paid Premium membership options.
     </p>
 
-    <h3>How do renewal reminders work?</h3>
+    <div class="plan-grid">
+
+      <div class="plan">
+        <h3>Regular Premium</h3>
+        <div class="price">
+          $4.99 <span>/ month</span>
+        </div>
+        <ul>
+          <li>Unlimited subscription tracking</li>
+          <li>Unlimited screenshot scans</li>
+          <li>Renewal and free-trial reminders</li>
+        </ul>
+      </div>
+
+      <div class="plan">
+        <h3>Student Premium</h3>
+        <div class="price">
+          $2.99 <span>/ month</span>
+        </div>
+        <ul>
+          <li>Same features as Regular Premium</li>
+          <li>Discounted student pricing</li>
+          <li>School email verification required</li>
+        </ul>
+      </div>
+
+    </div>
+
     <p>
-      TrialGuard is designed to provide reminders
-      7, 3, and 1 day before scheduled renewal dates.
+      Prices shown are in US dollars.
+      Applicable taxes, availability, and local
+      pricing may vary. The final purchase price
+      is displayed by the app store before
+      purchase confirmation.
     </p>
 
-    <h3>How can I update my subscription information?</h3>
-    <p>
-      Open the subscription you want to change and
-      select the edit option.
-    </p>
+    <details>
+      <summary>What is included in the Free plan?</summary>
+      <p>
+        The Free plan allows you to track up to
+        three subscriptions and includes one
+        complimentary screenshot scan per account.
+      </p>
+      <p>
+        Upgrade to Premium for unlimited
+        subscription tracking and screenshot scans.
+      </p>
+    </details>
 
-    <h2>Privacy</h2>
-    <p>
-      We respect your privacy. Please review our
-      <a href="https://thtboy-oniel.github.io/trialguard-privacy/">
-        Privacy Policy
-      </a>
-      to learn how information is handled.
-    </p>
+    <details>
+      <summary>Do Premium subscriptions automatically renew?</summary>
+      <p>
+        Regular Premium and Student Premium are
+        monthly auto-renewing subscriptions.
+        Unless canceled, they renew according to
+        the applicable app-store subscription terms.
+      </p>
+    </details>
+
+    <h2>Student Premium Verification</h2>
+
+    <details>
+      <summary>How do I qualify for Student Premium?</summary>
+      <p>
+        Open the Student Premium section in
+        TrialSentra and enter an eligible school
+        email address.
+      </p>
+      <p>
+        A verification code will be sent to that
+        email address. Enter the code in TrialSentra
+        to complete verification.
+      </p>
+      <p>
+        Successful verification allows eligible
+        students to request discounted pricing.
+        Verification alone does not purchase or
+        change a paid subscription.
+      </p>
+    </details>
+
+    <details>
+      <summary>Why haven't I received my verification code?</summary>
+      <ul>
+        <li>Confirm that your school email is correct.</li>
+        <li>Check your spam or junk email folder.</li>
+        <li>Allow a few minutes for email delivery.</li>
+        <li>Request another code when permitted.</li>
+        <li>Contact support if the issue continues.</li>
+      </ul>
+    </details>
+
+    <details>
+      <summary>What if my school email is not supported?</summary>
+      <p>
+        Contact customer support with the name of
+        your school and its official email domain.
+        We can review the eligibility of your
+        institution.
+      </p>
+      <p>
+        Eligibility is not guaranteed for every
+        educational email domain.
+      </p>
+    </details>
+
+    <details>
+      <summary>Does student verification expire?</summary>
+      <p>
+        Student eligibility may require periodic
+        re-verification. You can review your
+        verification status in TrialSentra.
+      </p>
+    </details>
+
+    <h2>Billing and Purchase Assistance</h2>
+
+    <details>
+      <summary>How do I restore my Premium purchase?</summary>
+      <ol>
+        <li>Sign in to your original TrialSentra account.</li>
+        <li>Open Settings.</li>
+        <li>Select Restore Purchases.</li>
+        <li>Allow time for membership synchronization.</li>
+      </ol>
+      <p>
+        Make sure you are using the appropriate
+        app-store account associated with your
+        original purchase.
+      </p>
+    </details>
+
+    <details>
+      <summary>I paid, but Premium is not active. What should I do?</summary>
+      <p>
+        Membership activation may require server
+        confirmation after your purchase.
+      </p>
+      <p>
+        Check your membership status and use
+        Restore Purchases if necessary.
+        Do not purchase again if your payment
+        has already been completed.
+      </p>
+      <p>
+        If the issue continues, contact customer
+        support for assistance.
+      </p>
+    </details>
+
+    <details>
+      <summary>How do I cancel TrialSentra Premium?</summary>
+      <p>
+        For subscriptions purchased through Apple:
+      </p>
+      <ol>
+        <li>Open Settings on your iPhone.</li>
+        <li>Tap your Apple Account name.</li>
+        <li>Select Subscriptions.</li>
+        <li>Select TrialSentra.</li>
+        <li>Choose the cancellation option.</li>
+      </ol>
+      <p>
+        You can also manage your subscription here:
+      </p>
+      <p>
+        <a href="https://apps.apple.com/account/subscriptions">
+          Manage Apple Subscriptions
+        </a>
+      </p>
+      <p>
+        Cancellation normally stops future renewal.
+        Access generally continues until the end
+        of the current paid period, subject to
+        the applicable store terms.
+      </p>
+    </details>
+
+    <details>
+      <summary>How do I request a refund?</summary>
+      <p>
+        Apple processes payments and refund requests
+        for purchases made through the App Store.
+      </p>
+      <p>
+        Visit
+        <a href="https://reportaproblem.apple.com/">
+          Apple's Report a Problem website
+        </a>
+        to request a refund for an eligible purchase.
+      </p>
+      <p>
+        Refund eligibility and approval are
+        determined by Apple.
+      </p>
+    </details>
+
+    <div class="notice">
+      <strong>Important:</strong>
+      Deleting your TrialSentra account or uninstalling
+      the app does not automatically cancel your
+      paid app-store subscription.
+    </div>
+
+    <h2>Notifications and Reminders</h2>
+
+    <details>
+      <summary>How do renewal reminders work?</summary>
+      <p>
+        TrialSentra is designed to provide reminders
+        7, 3, and 1 day before upcoming subscription
+        renewals and free-trial expiration dates.
+      </p>
+      <p>
+        Reminder availability depends on accurate
+        subscription information, notification
+        permissions, device settings, and service
+        availability.
+      </p>
+    </details>
+
+    <details>
+      <summary>Why am I not receiving reminders?</summary>
+      <ul>
+        <li>Confirm that notifications are enabled.</li>
+        <li>Check your iPhone notification settings.</li>
+        <li>Review Focus and Do Not Disturb settings.</li>
+        <li>Confirm your subscription renewal date.</li>
+        <li>Make sure the tracked subscription is active.</li>
+        <li>Open TrialSentra and check notification permissions.</li>
+        <li>Confirm that your device has internet access.</li>
+      </ul>
+      <p>
+        Contact customer support if reminders
+        continue to be unavailable.
+      </p>
+    </details>
+
+    <h2>Account and Security</h2>
+
+    <details>
+      <summary>How do I reset my password?</summary>
+      <p>
+        Use the password recovery option on the
+        TrialSentra sign-in screen, or the password
+        reset option in Settings.
+      </p>
+      <p>
+        Follow the instructions sent to your
+        registered account email address.
+      </p>
+    </details>
+
+    <details>
+      <summary>How do I delete my account?</summary>
+      <ol>
+        <li>Sign in to TrialSentra.</li>
+        <li>Open Settings.</li>
+        <li>Locate Account Actions.</li>
+        <li>Select Delete Account.</li>
+        <li>Follow the confirmation instructions.</li>
+      </ol>
+      <p>
+        Account deletion is subject to the data
+        retention provisions described in our
+        Privacy Policy.
+      </p>
+      <p>
+        Remember to separately manage any active
+        paid subscription through your app-store
+        account.
+      </p>
+    </details>
+
+    <details>
+      <summary>How can I request assistance with my personal data?</summary>
+      <p>
+        Contact Eluma Technologies at
+        <a href="mailto:Elumatechnologies@gmail.com">
+          Elumatechnologies@gmail.com
+        </a>
+        for privacy-related questions, applicable
+        data access requests, correction requests,
+        or account deletion assistance.
+      </p>
+    </details>
+
+    <h2>Privacy and Terms</h2>
+
+    <div class="support-card">
+      <p>
+        Learn more about how TrialSentra handles
+        personal information and the terms
+        applicable to your use of the application.
+      </p>
+
+      <p>
+        <a href="./index.html">
+          TrialSentra Privacy Policy
+        </a>
+      </p>
+
+      <p>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">
+          Apple Standard Terms of Use (EULA)
+        </a>
+      </p>
+    </div>
+
   </main>
 
   <footer>
-    <p>© 2026 Eluma Technologies</p>
-    <p>TrialGuard — Take control of your subscriptions.</p>
+    <strong>TRIALSENTRA</strong><br>
+    A product of Eluma Technologies.
+
+    <p>
+      <a href="./index.html">Privacy Policy</a>
+      <a href="./support.html">Support</a>
+      <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">
+        Terms of Use
+      </a>
+    </p>
+
+    <p>Your subscriptions. Your control.</p>
+
+    &copy; 2026 Eluma Technologies.
+    All rights reserved.
   </footer>
+
 </body>
 </html>
